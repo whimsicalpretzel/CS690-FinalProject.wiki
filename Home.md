@@ -29,9 +29,9 @@ As she winds down for the day, Sophia reflects on her creative goals: finish her
 # Use Cases
 
 # Constraints
-     * The UI will be console-based
-     * The latest version of dotnet (currently .NET 10.0) must be used
+     - The UI will be console-based
+     - The latest version of dotnet (currently .NET 10.0) must be used
 
 # Prototype
 
-Prototype diagram can be found here.
+Prototype diagram can be found [here](https://github.com/whimsicalpretzel/CS690-FinalProject/wiki/Prototype).
