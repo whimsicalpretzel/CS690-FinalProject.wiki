@@ -1,8 +1,8 @@
-Welcome to the CS690-FinalProject wiki!
+Welcome to the CS690-FinalProject wiki
 
 # Assigned Scenario
 
-Scenario: A Day in the Life of Sophia
+A Day in the Life of Sophia
 
 Morning
 
@@ -24,14 +24,14 @@ Evening
 
 As she winds down for the day, Sophia reflects on her creative goals: finish her drawings, complete her short story, and plan her next blog post.“If I had a way to track my projects and progress, I could focus better and actually finish them,” she thinks.
 
-# Business Requirement
+## Business Requirement
 
-# Use Cases
+## Use Cases
 
-# Constraints
-     - The UI will be console-based
-     - The latest version of dotnet (currently .NET 10.0) must be used
+## Constraints
+     * The UI will be console-based
+     * The latest version of dotnet (currently .NET 10.0) must be used
 
-# Prototype
+## Prototype
 
 Prototype diagram can be found [here](https://github.com/whimsicalpretzel/CS690-FinalProject/wiki/Prototype).
