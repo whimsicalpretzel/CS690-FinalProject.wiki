@@ -33,7 +33,7 @@ We create a software allowing creatives to organize, prioritize, and track diver
 
 
 * UC2: Capture and store creative ideas and projects
-* * asdf
+* asdf
 
 * UC3: Organize projects by type
 
