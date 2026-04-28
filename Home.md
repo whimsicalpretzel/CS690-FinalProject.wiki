@@ -30,16 +30,24 @@ We create a software allowing creatives to organize, prioritize, and track diver
 
 ## Use Cases
 * UC1: Track the incomplete/complete status of each project
-
+  * [FR1: Change project status between incomplete and complete](https://github.com/whimsicalpretzel/CS690-FinalProject/issues/1)
+  * [FR2: Display the status of each project](https://github.com/whimsicalpretzel/CS690-FinalProject/issues/2)
 
 * UC2: Capture and store creative ideas and projects
-* asdf
+  * [FR3: Create new ideas and projects](https://github.com/whimsicalpretzel/CS690-FinalProject/issues/3)
+  * [FR4: Update or delete stored ideas and projects](https://github.com/whimsicalpretzel/CS690-FinalProject/issues/4)
 
 * UC3: Organize projects by type
+  * [FR5: Categorize ideas by project type](https://github.com/whimsicalpretzel/CS690-FinalProject/issues/5)
+  * [FR6: Add a 'Not Categorized' label to any project not assigned a category](https://github.com/whimsicalpretzel/CS690-FinalProject/issues/6)
 
 * UC4: Prioritize projects based on importance and deadlines
+  * [FR7: Assign priority labels](https://github.com/whimsicalpretzel/CS690-FinalProject/issues/7)
+  * [FR8: Add and update deadlines](https://github.com/whimsicalpretzel/CS690-FinalProject/issues/8)
 
 * UC5: Review overall progress on all projects
+  * [FR9: Project progress dashboard](https://github.com/whimsicalpretzel/CS690-FinalProject/issues/9)
+  * [FR10: Filter or sort dashboard by deadline or priority](https://github.com/whimsicalpretzel/CS690-FinalProject/issues/10)
 
 ## Constraints
 * The UI will be console-based
