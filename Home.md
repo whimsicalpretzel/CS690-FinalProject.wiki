@@ -26,7 +26,19 @@ As she winds down for the day, Sophia reflects on her creative goals: finish her
 
 ## Business Requirement
 
+We create a software allowing creatives to organize, prioritize, and track diverse projects improving focus and increasing project completion.
+
 ## Use Cases
+* UC1: Track the incomplete/complete status of each project
+
+
+* UC2: Capture and store creative ideas and projects
+
+* UC3: Organize projects by type
+
+* UC4: Prioritize projects based on importance and deadlines
+
+* UC5: Review overall progress on all projects
 
 ## Constraints
      * The UI will be console-based
