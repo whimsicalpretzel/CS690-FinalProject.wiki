@@ -33,6 +33,7 @@ We create a software allowing creatives to organize, prioritize, and track diver
 
 
 * UC2: Capture and store creative ideas and projects
+* * asdf
 
 * UC3: Organize projects by type
 
@@ -41,8 +42,8 @@ We create a software allowing creatives to organize, prioritize, and track diver
 * UC5: Review overall progress on all projects
 
 ## Constraints
-     * The UI will be console-based
-     * The latest version of dotnet (currently .NET 10.0) must be used
+* The UI will be console-based
+* The lastest version of dotnet (currently .NET 10.0) must be used
 
 ## Prototype
 
