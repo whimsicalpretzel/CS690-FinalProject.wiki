@@ -56,3 +56,5 @@ We create a software allowing creatives to organize, prioritize, and track diver
 ## Prototype
 
 Prototype diagram can be found [here](https://github.com/whimsicalpretzel/CS690-FinalProject/wiki/Prototype).
+
+## Prioritization
