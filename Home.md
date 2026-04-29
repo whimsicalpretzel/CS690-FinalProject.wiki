@@ -49,6 +49,9 @@ We create a software allowing creatives to organize, prioritize, and track diver
   * [FR9: Project progress dashboard](https://github.com/whimsicalpretzel/CS690-FinalProject/issues/9)
   * [FR10: Filter or sort dashboard by deadline or priority](https://github.com/whimsicalpretzel/CS690-FinalProject/issues/10)
 
+* Non-functional Requirement
+ * [USE-1: A trained user shall be able to complete a core tasks (creating, updating, or deleting a project) within 2 minutes without assistance.](https://github.com/whimsicalpretzel/CS690-FinalProject/issues/11)
+
 ## Constraints
 * The UI will be console-based
 * The lastest version of dotnet (currently .NET 10.0) must be used
