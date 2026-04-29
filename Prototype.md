@@ -1,1 +1,1 @@
-Insert an image.
+![alt](url)
