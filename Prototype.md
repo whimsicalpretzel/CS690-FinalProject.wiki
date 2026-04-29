@@ -1,1 +1,1 @@
-![alt](url)
+![Prototype wireframe](https://github.com/whimsicalpretzel/CS690-FinalProject/blob/main/first%20prototype.png?raw=true)
