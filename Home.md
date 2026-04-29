@@ -61,6 +61,19 @@ We create a software allowing creatives to organize, prioritize, and track diver
 Prototype diagram can be found [here](https://github.com/whimsicalpretzel/CS690-FinalProject/wiki/Prototype).
 
 ## Prioritization
+
+* Use Cases:
+
+  * Use Case 1: High priority - Sophia expressed frustration multiple times about not knowing the progress of her projects.
+
+  * Use Case 2: High priority - Sophia's current system has her creative work and ideas spread everywhere. Being able to have work from all of her creative endeavors is the first step toward being able to organize like her friend.
+
+  * Use Case 3: Low Priority - Sophia wants to have an organizational system in place. Having everything in one system, through use case 2, will already be an improvement over her current system. Additional organization can be added after core functionality is in place.
+
+  * Use Case 4: High Priority - Sophia struggles with not knowing to work on next. Prioritization gives her guidance on where to put focus her creative energy.
+
+  * Use Case 5: Medium Priority - Being able to review the progress of her progress is one of the primary purposes of the system. With core functionality, Sophia will be able to track her progress by looking at each individual project. Later, addding the dashboard will give her the opportunity to review her progress on all goals at a glance, and filtering and sorting will allow her to focus on specfic priorities and deadlines.
+
 * Non-Functional Requirement: Priority - High
   * Sophia has a system in place that she uses for her sketches, blog ideas, and short stories. It is an inefficient system that Sophia feels holds her back, but it is a system. Usability is of the utmost importance because a system that is difficult for her to use will have all of the same issues with her current system with increased frustration feeling like she wasted her time on the new system.
 
