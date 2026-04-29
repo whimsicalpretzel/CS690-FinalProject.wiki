@@ -30,7 +30,7 @@ We create a software allowing creatives to organize, prioritize, and track diver
 
 ## Use Cases
 * UC1: Track the incomplete/complete status of each project
-  * [FR1: Change project status between incomplete and complete](https://github.com/whimsicalpretzel/CS690-FinalProject/issues/1)
+  * [FR1: Change project status between not started, in progress, and complete](https://github.com/whimsicalpretzel/CS690-FinalProject/issues/1)
   * [FR2: Display the status of each project](https://github.com/whimsicalpretzel/CS690-FinalProject/issues/2)
 
 * UC2: Capture and store creative ideas and projects
@@ -61,3 +61,29 @@ We create a software allowing creatives to organize, prioritize, and track diver
 Prototype diagram can be found [here](https://github.com/whimsicalpretzel/CS690-FinalProject/wiki/Prototype).
 
 ## Prioritization
+* Non-Functional Requirement: Priority - High
+  * Sophia has a system in place that she uses for her sketches, blog ideas, and short stories. It is an inefficient system that Sophia feels holds her back, but it is a system. Usability is of the utmost importance because a system that is difficult for her to use will have all of the same issues with her current system with increased frustration feeling like she wasted her time on the new system.
+
+* High Priority Functional Requirements:
+
+  * FR1 and FR2: Sophia states that she wants to be able to track her projects and progress. By giving her the ability to set, change, and see the status of each project, she will have the ability to know if a project has more work to be done.
+
+  * FR3: Much of Sophia's frustration in her current system comes from having things in multiple different locations: sketch books, notebooks, sticky notes, and more. Providing a single place for Sophia to have much of her work saved alleviates that issue.
+
+  * FR7: Sophia stated that she has a hard time deciding what to work on next. Priority labels provide her a map that she can follow when deciding what project needs her attention the most.
+
+  * FR9: Sophia believes that she would be more efficient with her work if she knew the progress of her projects. A dashboard allows her to see all of her projects on a single page. At a quick glance she will have the ability to reflect on the progress of her goals, view what to work on next, and celebrate what she has accomplished.
+
+* Medium Priority Functional Requirements:
+
+  * FR4: It is most important that Sophia be able to add projects to her list, but as she uses the system more, she will likely want to update aspects of her project or delete projects from her list entirely as her creative focus shifts.
+
+  * FR5: Sophia has a variety of creative endeavors, so being able to categorize each type of endeavor can help her organize all of them, but the initial ability to add projects is more important than the ability to organize them.
+
+  * FR8: Prioritization will help guide Sophia toward what to work on next, which is a pain point in her current system; however, sometimes deadlines can also impact what work needs to be addressed. The due date can act as a secondary guide when Sophia wants to know what to work on next.
+
+  * FR10: The ability to sort and filter the dashboard will help Sophia decide what her next work should be. This is something that will not be needed until Sophia has used the system more and has added a lot of projects. Until then, she will be able to scroll her project list to look at priority and deadlines.
+
+* Low Priority Functional Requirements:
+
+  * FR6: A default of 'not categorized' will allow Sophia to quickly add ideas or projects that she does not want to or care to place into a category.  However, this is not a necessary part of the system's initial functionality.
