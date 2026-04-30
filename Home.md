@@ -70,7 +70,7 @@ Prototype diagram can be found [here](https://github.com/whimsicalpretzel/CS690-
 
   * Use Case 3: Low Priority - Sophia wants to have an organizational system in place to help structure her work. Having everything in one system will already be an improvement over her current system, and address many of her current issues, which makes this a lower priority use case.
 
-  * Use Case 4: High Priority - Sophia struggles with not knowing to work on next. Prioritization gives her guidance on where to put focus her creative energy.
+  * Use Case 4: High Priority - Sophia struggles with not knowing what to work on next. Prioritization gives her guidance on where to put focus her creative energy.
 
   * Use Case 5: Medium Priority - Being able to review the progress of her progress is one of the primary purposes of the system. With core functionality, Sophia will be able to track her progress by looking at each individual project. Later, addding the dashboard will give her the opportunity to review her progress on all goals at a glance, and filtering and sorting will allow her to focus on specfic priorities and deadlines.
 
