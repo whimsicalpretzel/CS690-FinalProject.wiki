@@ -26,28 +26,28 @@ As she winds down for the day, Sophia reflects on her creative goals: finish her
 
 ## Business Requirement
 
-We create a software allowing creatives to organize, prioritize, and track diverse projects improving focus and increasing project completion.
+We create a software allowing creatives to organize, prioritize, and track diverse projects in one place, improving focus and increasing project completion.
 
 ## Use Cases
 * UC1: Track the incomplete/complete status of each project
-  * [FR1: Change project status between not started, in progress, and complete](https://github.com/whimsicalpretzel/CS690-FinalProject/issues/1)
-  * [FR2: Display the status of each project](https://github.com/whimsicalpretzel/CS690-FinalProject/issues/2)
+  * [FR1: A user shall change project status between not started, in progress, and complete](https://github.com/whimsicalpretzel/CS690-FinalProject/issues/1)
+  * [FR2: A user shall view the status of each project](https://github.com/whimsicalpretzel/CS690-FinalProject/issues/2)
 
 * UC2: Capture and store creative ideas and projects
-  * [FR3: Create new ideas and projects](https://github.com/whimsicalpretzel/CS690-FinalProject/issues/3)
-  * [FR4: Update or delete stored ideas and projects](https://github.com/whimsicalpretzel/CS690-FinalProject/issues/4)
+  * [FR3: A user shall create new ideas and projects](https://github.com/whimsicalpretzel/CS690-FinalProject/issues/3)
+  * [FR4: A user shall update or delete stored ideas and projects](https://github.com/whimsicalpretzel/CS690-FinalProject/issues/4)
 
 * UC3: Organize projects by type
-  * [FR5: Categorize ideas by project type](https://github.com/whimsicalpretzel/CS690-FinalProject/issues/5)
-  * [FR6: Add a 'Not Categorized' label to any project not assigned a category](https://github.com/whimsicalpretzel/CS690-FinalProject/issues/6)
+  * [FR5: A user shall categorize projects by type](https://github.com/whimsicalpretzel/CS690-FinalProject/issues/5)
+  * [FR6: The system shall assign a 'Not Categorized' label to any project not assigned a category](https://github.com/whimsicalpretzel/CS690-FinalProject/issues/6)
 
 * UC4: Prioritize projects based on importance and deadlines
-  * [FR7: Assign priority labels](https://github.com/whimsicalpretzel/CS690-FinalProject/issues/7)
-  * [FR8: Add and update deadlines](https://github.com/whimsicalpretzel/CS690-FinalProject/issues/8)
+  * [FR7: A user shall assign priority labels](https://github.com/whimsicalpretzel/CS690-FinalProject/issues/7)
+  * [FR8: A user shall add and update deadlines](https://github.com/whimsicalpretzel/CS690-FinalProject/issues/8)
 
 * UC5: Review overall progress on all projects
-  * [FR9: Project progress dashboard](https://github.com/whimsicalpretzel/CS690-FinalProject/issues/9)
-  * [FR10: Filter or sort dashboard by deadline or priority](https://github.com/whimsicalpretzel/CS690-FinalProject/issues/10)
+  * [FR9: A user shall view a project progress dashboard](https://github.com/whimsicalpretzel/CS690-FinalProject/issues/9)
+  * [FR10: A user shall filter or sort dashboard by deadline or priority](https://github.com/whimsicalpretzel/CS690-FinalProject/issues/10)
 
 * Non-functional Requirement
  * [USE-1: A trained user shall be able to complete a core tasks (creating, updating, or deleting a project) within 2 minutes without assistance.](https://github.com/whimsicalpretzel/CS690-FinalProject/issues/11)
@@ -68,7 +68,7 @@ Prototype diagram can be found [here](https://github.com/whimsicalpretzel/CS690-
 
   * Use Case 2: High priority - Sophia's current system has her creative work and ideas spread everywhere. Being able to have work from all of her creative endeavors is the first step toward being able to organize like her friend.
 
-  * Use Case 3: Low Priority - Sophia wants to have an organizational system in place. Having everything in one system, through use case 2, will already be an improvement over her current system. Additional organization can be added after core functionality is in place.
+  * Use Case 3: Low Priority - Sophia wants to have an organizational system in place to help structure her work. Having everything in one system will already be an improvement over her current system, and address many of her current issues, which makes this a lower priority use case.
 
   * Use Case 4: High Priority - Sophia struggles with not knowing to work on next. Prioritization gives her guidance on where to put focus her creative energy.
 
