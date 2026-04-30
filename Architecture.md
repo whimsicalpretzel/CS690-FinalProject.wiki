@@ -1,0 +1,1 @@
+![Architecture](https://github.com/whimsicalpretzel/CS690-FinalProject/blob/main/Architecture.JPG?raw=true)
