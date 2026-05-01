@@ -1,0 +1,1 @@
+![UI Mock Up](https://github.com/whimsicalpretzel/CS690-FinalProject/blob/main/UI%20mock%20up.JPG?raw=true)
